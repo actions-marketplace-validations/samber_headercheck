@@ -37,7 +37,7 @@ jobs:
       run: cat go.sum
 
     - name: Create release
-      uses: softprops/action-gh-release@v2
+      uses: softprops/action-gh-release@v3
       with:
         files: |
           bin/headercheck
